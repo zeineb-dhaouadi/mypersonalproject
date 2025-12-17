@@ -1,0 +1,260 @@
+body {
+    background: #1a1a2e;
+    min-height: 100vh;
+    margin: 0;
+    padding-left: 200px;
+    color: #fff;
+}
+
+.navbar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100vh;
+    background: #dc3545 !important;
+    flex-direction: column;
+    padding: 20px 0;
+    z-index: 1000;
+}
+
+.navbar .navbar-brand {
+    padding: 15px 10px;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-align: center;
+    display: block;
+    word-wrap: break-word;
+}
+
+.navbar .navbar-nav {
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar .nav-item {
+    width: 100%;
+}
+
+.navbar .nav-link {
+    padding: 12px 15px;
+    width: 100%;
+    transition: background 0.3s;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.navbar .nav-link:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+/* Hide hamburger on desktop */
+.navbar-toggler {
+    display: none;
+}
+
+.navbar .dropdown-menu {
+    background: #dc3545;
+    border: none;
+    font-size: 0.9rem;
+    min-width: 150px;
+}
+
+.navbar .dropdown-item {
+    color: #fff;
+    padding: 10px 15px;
+    transition: background 0.3s;
+    font-size: 0.9rem;
+}
+
+.navbar .dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+.main-content {
+    padding: 40px;
+}
+
+.btn-back {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 30px;
+}
+
+.btn-back:hover {
+    background: #fff;
+    color: #1976d2;
+    transform: translateX(-5px);
+}
+
+.game-details-container {
+    background: linear-gradient(135deg, #232526 40%, #35336b 100%);
+    border-radius: 20px;
+    padding: 40px;
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+}
+
+.game-header {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+.game-detail-image {
+    width: 400px;
+    height: 300px;
+    object-fit: fill;
+    border-radius: 15px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.game-info {
+    flex: 1;
+}
+
+.game-info h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.genre-tag {
+    font-size: 1.2rem;
+    color: #1976d2;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.genre-tag span {
+    color: #fff;
+}
+
+.game-description {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #e0e0e0;
+}
+
+.trailer-section h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #fff;
+}
+
+.btn-watch-trailer {
+    display: inline-block;
+    background: #dc3545;
+    color: #fff;
+    padding: 15px 40px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+}
+
+.btn-watch-trailer:hover {
+    background: #c82333;
+    color: #fff;
+    text-decoration: none;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(220, 53, 69, 0.6);
+}
+
+@media (max-width: 991px) {
+    body {
+        padding-left: 0;
+        padding-top: 60px;
+    }
+    
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        flex-direction: row;
+        padding: 10px 15px;
+    }
+    
+    .navbar-toggler {
+        display: block;
+        border-color: rgba(255, 255, 255, 0.5);
+    }
+    
+    .navbar .navbar-brand {
+        padding: 10px 0;
+        font-size: 1.2rem;
+        text-align: left;
+    }
+    
+    .navbar .navbar-collapse {
+        background: #dc3545;
+    }
+    
+    .navbar .navbar-nav {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .navbar .nav-link {
+        text-align: left;
+        padding: 12px 15px;
+    }
+    
+    .main-content {
+        padding: 20px 15px;
+    }
+    
+    .game-header {
+        flex-direction: column;
+    }
+    
+    .game-detail-image {
+        width: 100%;
+        height: auto;
+    }
+    
+    .game-info h1 {
+        font-size: 2rem;
+    }
+    
+    .btn-watch-trailer {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .main-content {
+        padding: 15px 10px;
+    }
+    
+    .game-info h1 {
+        font-size: 1.5rem;
+    }
+    
+    .game-description {
+        font-size: 0.9rem;
+    }
+    
+    .btn-back {
+        font-size: 0.9rem;
+        padding: 8px 16px;
+    }
+    
+    .btn-watch-trailer {
+        font-size: 0.9rem;
+    }
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Details - Game Tracker</title>
+    <!-- Bootstrap 5 CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <!-- Custom stylesheet for game details page -->
+    <link rel="stylesheet" href="../css/game-details.css">
+</head>
+<body>
+    <!-- Fixed left sidebar navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="acceuil.html">🎮 Game Tracker</a>
+        <!-- Hamburger menu button for mobile/tablet -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a href="inscription.html" class="nav-link">Sign Up</a></li>
+                <li class="nav-item"><a href="connexion.html" class="nav-link">Login</a></li>
+                <!-- Dropdown menu for collection sections -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="collectionDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        My Collection
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="collectionDropdown">
+                        <a class="dropdown-item" href="collection.html#wishlist">Wishlist</a>
+                        <a class="dropdown-item" href="collection.html#liked">Liked Games</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content container -->
+    <div class="container main-content">
+        <!-- Back button to return to collection page -->
+        <button onclick="window.history.back()" class="btn-back">← Back to Collection</button>
+        
+        <!-- Game details container -->
+        <div class="game-details-container">
+            <!-- Game header with image and info -->
+            <div class="game-header">
+                <!-- Game cover image (populated via JavaScript) -->
+                <img id="gameImage" src="" alt="" class="game-detail-image">
+                <div class="game-info">
+                    <!-- Game name (populated via JavaScript) -->
+                    <h1 id="gameName"></h1>
+                    <!-- Genre tag (populated via JavaScript) -->
+                    <p class="genre-tag">Genre: <span id="gameGenre"></span></p>
+                    <!-- Game description (populated via JavaScript) -->
+                    <p id="gameDescription" class="game-description"></p>
+                </div>
+            </div>
+            
+            <!-- Trailer section -->
+            <div class="trailer-section">
+                <h2>Game Trailer</h2>
+                <!-- Red button that opens YouTube trailer in new tab -->
+                <a id="watchTrailerBtn" href="#" target="_blank" class="btn-watch-trailer">Watch Trailer</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript file handling game details population -->
+    <script src="../js/game-details.js"></script>
+    <!-- Bootstrap 5 JavaScript bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

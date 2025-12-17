@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Collection - Game Tracker</title>
+    <!-- Bootstrap 5 CSS ---->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <!-- Font Awesome icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom stylesheet for collection page -->
+    <link rel="stylesheet" href="../css/collection.css">
+</head>
+<body>
+    <!-- Fixed left sidebar navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="acceuil.html">🎮 Game Tracker</a>
+        <!-- Hamburger menu button for mobile/tablet -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a href="inscription.html" class="nav-link">Sign Up</a></li>
+                <li class="nav-item"><a href="connexion.html" class="nav-link">Login</a></li>
+                <!-- Dropdown menu for collection sections -->
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle active" href="#" id="collectionDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        My Collection
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="collectionDropdown">
+                        <a class="dropdown-item" href="#wishlist" onclick="switchToTab('wishlist')">Wishlist</a>
+                        <a class="dropdown-item" href="#liked" onclick="switchToTab('liked')">Liked Games</a>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main content container -->
+    <div class="container-fluid main-content">
+        <!-- Top bar with page title and user actions -->
+        <div class="user-info">
+            <h1 class="page-title">My Game Collection</h1>
+            <div class="user-actions">
+                <!-- Genre filter dropdown -->
+                <select id="genreFilter" class="genre-filter">
+                    <option value="">All Genres</option>
+                    <option value="Adventure">Adventure</option>
+                    <option value="Sandbox">Sandbox</option>
+                    <option value="RPG">RPG</option>
+                    <option value="Horror">Horror</option>
+                    <option value="Action">Action</option>
+                    <option value="Puzzle">Puzzle</option>
+                    <option value="Shooter">Shooter</option>
+                </select>
+                <!-- Search bar for filtering games by name or genre -->
+                <input type="text" id="searchBar" class="search-input" placeholder="Search games...">
+                <!-- Welcome message showing logged-in username -->
+                <span id="welcomeUser" class="welcome-text"></span>
+                <!-- Logout button -->
+                <button id="logoutBtn" class="btn-logout">Logout</button>
+            </div>
+        </div>
+
+        <!-- Top Section - Two columns for Wishlist and Liked Games -->
+        <div class="top-lists-section">
+            <!-- Wishlist container -->
+            <div class="list-container">
+                <h2>Wishlist</h2>
+                <!-- Dynamically populated wishlist games -->
+                <div id="wishlistGames" class="games-horizontal-list">
+                    <!-- Games will be added here dynamically via JavaScript -->
+                </div>
+            </div>
+            <!-- Liked Games container -->
+            <div class="list-container">
+                <h2>Liked Games</h2>
+                <!-- Dynamically populated liked games -->
+                <div id="likedGames" class="games-horizontal-list">
+                    <!-- Games will be added here dynamically via JavaScript -->
+                </div>
+            </div>
+        </div>
+
+        <!-- Available Games Section - Shows all games in catalog -->
+        <div class="available-games-section">
+            <h2>Available Games</h2>
+            <!-- Grid layout for game cards -->
+            <div id="availableGames" class="games-grid">
+                <!-- Pre-populated games will be rendered here via JavaScript -->
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <!-- JavaScript file handling collection page logic -->
+    <script src="../js/collection.js"></script>
+    <!-- Bootstrap 5 JavaScript bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
